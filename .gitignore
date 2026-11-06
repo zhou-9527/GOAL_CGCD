@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Training outputs and checkpoints
+log_offline/
+log_online/
+log_online_save/
+feature_extract_dir/
+pretrained/
+*.pt
+*.pth
+*.ckpt
+
+# Local experiment artifacts
+runs/
+wandb/
+tmp/
+.pytest_cache/
+.venv/
+venv/
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.baiduyun.uploading.cfg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

@@ -1,0 +1,18 @@
+================================================================================
+GOAL Online Incremental Evaluation Results
+Tested on sessions: Session-1, Session-2, Session-3, Session-4, Session-5, Session-6, Session-7, Session-8, Session-9, Session-10
+Dataset: cifar100
+Novel targets shuffle order: [78, 61, 60, 91, 52, 77, 88, 81, 72, 54, 83, 85, 76, 84, 68, 57, 64, 95, 98, 79, 65, 80, 82, 66, 92, 70, 93, 58, 63, 75, 55, 67, 90, 99, 51, 62, 87, 74, 56, 73, 86, 71, 69, 59, 89, 96, 53, 50, 97, 94]
+Session-1: All(Hard)=0.8740 Old=0.8736 New=0.8780 | All(Soft)=0.8740 Seen=0.8736 Unseen=0.8780
+Session-2: All(Hard)=0.8483 Old=0.8528 New=0.8260 | All(Soft)=0.8483 Seen=0.8469 Unseen=0.8640
+Session-3: All(Hard)=0.8188 Old=0.8636 New=0.6693 | All(Soft)=0.8188 Seen=0.8475 Unseen=0.4740
+Session-4: All(Hard)=0.7717 Old=0.8310 New=0.6235 | All(Soft)=0.7717 Seen=0.7772 Unseen=0.7000
+Session-5: All(Hard)=0.7449 Old=0.8454 New=0.5440 | All(Soft)=0.7449 Seen=0.7600 Unseen=0.5340
+Session-6: All(Hard)=0.7115 Old=0.8232 New=0.5253 | All(Soft)=0.7115 Seen=0.7233 Unseen=0.5340
+Session-7: All(Hard)=0.6902 Old=0.8106 New=0.5183 | All(Soft)=0.6902 Seen=0.6894 Unseen=0.7040
+Session-8: All(Hard)=0.6653 Old=0.8278 New=0.4622 | All(Soft)=0.6653 Seen=0.6748 Unseen=0.5040
+Session-9: All(Hard)=0.6511 Old=0.7786 New=0.5093 | All(Soft)=0.6511 Seen=0.6459 Unseen=0.7440
+Session-10: All(Hard)=0.6366 Old=0.7794 New=0.4938 | All(Soft)=0.6366 Seen=0.6394 Unseen=0.5840
+Average over 10 sessions: All(Hard)=0.7412 Old=0.8286 New=0.6050 | All(Soft)=0.7412 Seen=0.7478 Unseen=0.6520
+================================================================================
+
